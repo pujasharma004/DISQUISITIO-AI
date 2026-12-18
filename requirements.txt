@@ -1,0 +1,31 @@
+
+# LangChain core framework and LCEL / Runnable support
+langchain>=1.0.0
+langchain-core>=1.0.0
+
+# Multi-agent orchestration and ReAct agent support
+langgraph>=1.0.0
+
+# Local Ollama model integration (ChatOllama)
+langchain-ollama>=1.0.0
+ollama>=0.4.0
+
+# Tavily web-search integration
+langchain-tavily>=0.2.0
+tavily-python>=0.5.0
+
+# Web scraping and HTML parsing
+beautifulsoup4>=4.12.0
+requests>=2.32.0
+lxml>=5.0.0
+
+# Environment-variable and configuration management
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# HTTP client utilities
+httpx>=0.27.0
+
+#frontend
+fastapi
+uvicorn
